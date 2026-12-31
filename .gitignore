@@ -1,0 +1,60 @@
+
+# ==========================================
+# Compiled binaries
+# ==========================================
+
+.solution
+debug_test
+*.out
+*.exe
+*.o
+*.so
+*.a
+
+
+# ==========================================
+# Competitive Companion / CP Input TXT
+# ==========================================
+
+solutions/input.txt
+solutions/expected.txt
+solutions/output.txt
+solutions/debug.txt
+
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# ==========================================
+# VS Code temporary files
+# ==========================================
+
+.vscode/.ropeproject/
+
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+.directory
+
+
+# ==========================================
+# Temporary files and backups
+# ==========================================
+
+*.swp
+*.swo
+*~
+*.bak

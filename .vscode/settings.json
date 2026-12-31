@@ -1,0 +1,21 @@
+{
+    "task.allowAutomaticTasks": "on",
+    
+    "cpInputTxt.runOnCtrlEnter": true,
+    "cpInputTxt.showInputAndExpectedOutput": true,
+    "cpInputTxt.checkVerdict": true,
+    "cpInputTxt.saveExpectedOutput": true,
+
+    "cpInputTxt.saveBeforeRun": true,
+    "cpInputTxt.clearTerminalBeforeRun": true,
+
+    "cpInputTxt.port": 10045,
+    "cpInputTxt.fileName": "input.txt",
+    "cpInputTxt.outputFileName": "expected.txt",
+
+    "cpInputTxt.saveLocation": "activeFolder",
+    "cpInputTxt.testCaseFormat": "first",
+    "cpInputTxt.openOnSave": false,
+
+    "cpInputTxt.customRunCommand": "g++ -std=c++20 -O2 -pipe -DLOCAL \"${file}\" -o \"${fileDirname}/.solution\" && \"${fileDirname}/.solution\" 2> \"${fileDirname}/debug.txt\" | tee \"${fileDirname}/output.txt\"",
+}

@@ -1,0 +1,37 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Competitive Companion Listener",
+            "type": "process",
+            "command": "python3",
+            "args": [
+                "${workspaceFolder}/tools/cc_listener.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "isBackground": true,
+            "problemMatcher": {
+                "pattern": {
+                    "regexp": "^$"
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "Competitive Companion listener running on port 10046",
+                    "endsPattern": "Competitive Companion listener stopped"
+                }
+            },
+            "presentation": {
+                "reveal": "never",
+                "panel": "dedicated",
+                "showReuseMessage": false
+            },
+            "runOptions": {
+                // "runOn": "folderOpen",
+                "instanceLimit": 1
+            }
+        }
+    ]
+}
