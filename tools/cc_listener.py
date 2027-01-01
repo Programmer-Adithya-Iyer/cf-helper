@@ -51,8 +51,6 @@ constexpr int MOD2 = 998244353;
 constexpr int INF = 1e9;
 constexpr ll LINF = 4e18;
 
-// #region Macros
-
 #define all(x) (x).begin(), (x).end()
 #define rall(x) (x).rbegin(), (x).rend()
 
@@ -83,7 +81,9 @@ using std::lcm;
 #define toggle_bit(x, i) ((x) ^ (1LL << (i)))
 #define check_bit(x, i) (((x) >> (i)) & 1LL)
 
-// #endregion
+#define FOR(i, a, b) for (int i = a; i < b; i++)
+#define ROF(i, a, b) for (int i = a; i >= b; i--)
+#define REP(i, n) for (int i = 0; i < n; i++)
 
 ll cdiv(ll a, ll b) {
     return a / b + (a % b != 0);
@@ -103,6 +103,14 @@ bool is_prime(ll n) {
     return true;
 }
 
+// Bitwise functions
+// __builtin_popcount(x);   Counts the number of set bits (1s) in an unsigned int.
+// __builtin_popcountll(x); Counts the number of set bits (1s) in an unsigned long long.
+// __builtin_clz(x);        Counts leading zeros (from the most significant bit) in an unsigned int.
+// __builtin_clzll(x);      Counts leading zeros in an unsigned long long.
+// __builtin_ctz(x);        Counts trailing zeros (from the least significant bit) in an unsigned int.
+// __builtin_ctzll(x);      Counts trailing zeros in an unsigned long long.
+
 void solve() {
 
 }
@@ -120,13 +128,6 @@ int main() {
 
     return 0;
 }
-
-// __builtin_popcount(x);
-// __builtin_popcountll(x);
-// __builtin_clz(x);
-// __builtin_clzll(x);
-// __builtin_ctz(x);
-// __builtin_ctzll(x);
 '''
 
 
