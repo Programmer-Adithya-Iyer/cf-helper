@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOLUTIONS = ROOT / "solutions"
 
 BOILERPLATE = r'''#include <bits/stdc++.h>
+#include <cassert>
 using namespace std;
 
 #ifdef LOCAL
